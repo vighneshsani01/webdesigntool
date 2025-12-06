@@ -1,0 +1,159 @@
+html,
+body {
+    margin: 0px;
+    padding: 0px;
+    scrollbar-width: none;
+}
+
+html {
+    scroll-padding-top: 60px;
+}
+
+h1,
+p,
+button {
+    overflow-wrap: anywhere;
+}
+
+.text_georgia {
+    font-family: "Georgia";
+}
+
+.text_roboto {
+    font-family: "Roboto";
+}
+
+.text_monospace {
+    font-family: 'Monospace';
+}
+
+.text_italic {
+    font-style: italic;
+}
+
+.text_shadow {
+    text-shadow: 2px 2px 0px #000000;
+}
+
+.banner_bg_container_color {
+    background: linear-gradient(140deg, #00163b, #002a6b, #063B78, #004c9b);
+}
+
+.banner_bg_container_image {
+    background-image: url('https://assets.ccbp.in/frontend/responsive-website/landing-section-bg.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    min-height: 85vh;
+    margin-top: 20px;
+}
+
+.navbar_logo {
+    width: 100px;
+    height: auto;
+}
+
+.navbar_style {
+    backdrop-filter: blur(6px);
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.02), transparent);
+}
+
+.navbar_links {
+    color: #6B6B6B !important;
+    font-weight: 500 !important;
+    font-family: 'Roboto' !important;
+}
+
+.navbar_links:hover {
+    background-color: #FFFFFF1A;
+    border-radius: 5px;
+    transform: scale(1.05);
+    color: #000000 !important;
+}
+
+.button {
+    background: linear-gradient(135deg, #3D5AFE, #A8D8FF);
+    color: #ffffff;
+    font-family: 'Roboto';
+    padding: 10px;
+    border-radius: 100px !important;
+    border-width: 0px;
+    font-size: large;
+    font-weight: 500;
+    height: 45px;
+    width: 150px;
+    text-align: center;
+}
+
+.button:hover {
+    background: linear-gradient(135deg, #A8D8FF, #3D5AFE);
+    transform: scale(1.1) !important;
+    transition: 0.5s !important;
+}
+
+.logos_section_bg_container {
+    background: linear-gradient(135deg, #3B82F6, #4338CA, #8B5CF6);
+}
+
+.logos_section_image {
+    filter: brightness(150%);
+}
+
+.logos_section_image:hover {
+    filter: brightness(300%);
+    transform: scale(1.03);
+}
+
+.design_deliver_section_bg_container {
+    background: linear-gradient(135deg, #A8D8FF, #3D5AFE);
+}
+
+@media (min-width: 768px) {
+    .w-md-50 {
+        width: 50% !important;
+    }
+}
+
+.tools_section_bg_container {
+    background: linear-gradient(130deg, #ffffff, #A8D8FF);
+}
+
+.features_section_bg_container {
+    background: linear-gradient(125deg, #A8D8FF, #8094FF, #CDE6FF);
+
+}
+
+.footer_section_bg_container {
+    background: linear-gradient(135deg, #0d2436, #152c3e, #1e3746);
+}
+
+.para_color_footer {
+    color: #5a7184;
+}
+
+.footer_section_icons {
+    color: #0d2436;
+    font-size: 24px;
+    background-color: #5a7184;
+}
+
+.footer_section_icons:hover {
+    color: #0d2436;
+    background-color: violet; 
+}
+
+.footer_section_paras:hover {
+    color: violet;
+}
+
+.footer_section_image:hover {
+    transform: scale(1.05);
+    transition: 0.3s;
+    filter: brightness(150%);
+}
+
+.footer_hr_line {
+    height: 3px;
+    background-color: violet;
+}
+/* background: linear-gradient(135deg, #1E1B4B, #0F172A); footer section bg color */
